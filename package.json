@@ -1,0 +1,46 @@
+{
+  "name": "docchain",
+  "version": "1.0.0",
+  "description": "Multi-Role Blockchain Document Verification System",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd blockchain && npm install && cd ../frontend && npm install",
+    "start-blockchain": "cd blockchain && npx hardhat node",
+    "deploy-local": "cd blockchain && npx hardhat run scripts/deploy.js --network localhost",
+    "deploy-sepolia": "cd blockchain && npx hardhat run scripts/deploy.js --network sepolia",
+    "start-frontend": "cd frontend && npm start",
+    "build-frontend": "cd frontend && npm run build",
+    "test": "cd blockchain && npx hardhat test",
+    "clean": "cd blockchain && npx hardhat clean && cd ../frontend && rm -rf build",
+    "dev": "concurrently \"npm run start-blockchain\" \"npm run start-frontend\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nish12345944/DocChain.git"
+  },
+  "keywords": [
+    "blockchain",
+    "document-verification",
+    "ethereum",
+    "solidity",
+    "react",
+    "ipfs",
+    "web3",
+    "dapp",
+    "smart-contracts",
+    "certificate-verification"
+  ],
+  "author": "DocChain Team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Nish12345944/DocChain/issues"
+  },
+  "homepage": "https://github.com/Nish12345944/DocChain#readme",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

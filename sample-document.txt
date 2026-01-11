@@ -1,0 +1,24 @@
+UNIVERSITY TRANSCRIPT
+====================
+
+Student Name: John Doe
+Student ID: 2021CS001
+University: Tech University
+Program: Bachelor of Computer Science
+Academic Year: 2021-2024
+
+COURSES COMPLETED:
+- Data Structures and Algorithms: A
+- Database Management Systems: A-
+- Web Development: B+
+- Software Engineering: A
+- Computer Networks: B+
+- Operating Systems: A-
+
+GPA: 3.7/4.0
+Graduation Date: May 2024
+Status: Completed
+
+This document is issued for verification purposes.
+Document ID: TU-2024-001
+Issue Date: June 15, 2024
